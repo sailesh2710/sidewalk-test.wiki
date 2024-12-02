@@ -52,7 +52,7 @@ This file defines the application’s essential information, including its packa
 
 The manifest ensures the app is configured to launch properly with the main activity and sets up the required application metadata.
 
-<img width="500" alt="" src="https://github.com/user-attachments/assets/cfe5a367-de73-43ba-a4a1-9e1a2425d17a">
+<img width="500" alt="" src="https://github.com/user-attachments/assets/585c4b13-4dd3-4d0f-886e-fe0b1fb7fb3e">
 
 ---
 
@@ -97,9 +97,9 @@ The main activity implements the app’s core functionality, handling image sele
 
 •	Ensures models are closed properly in onDestroy.
 
-<img width="500" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/4da12f94-6c00-493b-bf44-a228835c019c">
+<img width="500" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/4861e7c9-3b08-4c9e-a521-8d06757cfd08">
 
-<img width="500" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/0191875c-e341-4135-a03c-41d8b9d0dab6">
+<img width="500" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/5045cd95-f690-4d06-bf78-5a351b6f89ef">
 
 
 ---
@@ -122,7 +122,7 @@ Defines the layout for MainActivity.
 
 •	Offers feedback via a severity prompt based on regression analysis.
 
-<img width="500" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/dae05c81-c833-4e9b-904c-9117fab9db05">
+<img width="500" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/ba7d02b7-5915-43ff-b5f0-cfa53e04b9a3">
 
 ---
 
@@ -149,7 +149,7 @@ Contains the TensorFlow Lite model files:
 
 •	The Regressionmodel provides severity scoring to guide user action.
 
-<img width="500" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/711878e1-1dd9-4bce-aa72-b638c114f549">
+<img width="500" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/c445231f-4d29-488b-8e60-7c73faffd8e5">
 
 ---
 
@@ -164,7 +164,7 @@ The app integrates Android and TensorFlow Lite models to analyze images for side
 1. **Starting application:**
 
 <div align="center">
-  <img width="200" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/c2b05602-03fc-4e30-bdf8-c98b989ea18f">
+  <img width="200" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/ed92943d-73f4-444e-9efb-fba7c218f02b">
 </div>
 
 
@@ -172,17 +172,17 @@ The app integrates Android and TensorFlow Lite models to analyze images for side
 
 <div align="center">
 
-<img width="200" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/c1d0773a-e55d-40fb-9f0f-4e7e47109808"> </div>
+<img width="200" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/0e040f85-81a4-458a-8473-4c1b2ece9df8"> </div>
 
 3. **Choose an image:**
 
-<div align="center"><img width="200" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/36beb654-c427-40df-8164-7069938cdd5c">
+<div align="center"><img width="200" alt="Screenshot 2024-12-02 at 11 14 52 AM" src="https://github.com/user-attachments/assets/84b180f1-36ae-4098-82cc-e3d206860c9b">
 
-<img width="200" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/5408b134-35bb-41b5-85b9-0b0afe20d50d"></div>
+<img width="200" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/15803e39-469e-410f-afb5-6778690c301e"></div>
 
 4. **Output:**
 
-<div align="center"><img width="200" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/1fee56e0-3943-4b4e-90e0-8aa583a41798"></div>
+<div align="center"><img width="200" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/fdf52b0c-df8c-4300-812e-1fd3cfd2bb39"></div>
 
 ---
 
