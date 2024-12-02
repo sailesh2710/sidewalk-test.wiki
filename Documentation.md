@@ -17,21 +17,26 @@ Steps to Set Up and Run the Application
 1. **Clone the Repository:** The android application is available in this repo
 
    ```bash
-   gitclone
+   git clone https://github.com/sailesh2710/sidewalk-test.git
+
+<div align="center"><img width="800" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/729f6c2b-26e3-4297-87d9-2a3569f62af3"></div>
+
 #### Screenshot 1.1 (Screenshot of files uploaded to github)
-<img width="800" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="">
+<img width="800" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/4db42ef8-725b-4466-82bf-e5841a1d643b">
+
 
 2. **Code Files:**
 #### Screenshot 1.2 (Directory view of "temp" directory which contains the unziped files and directory structures)
-<img width="800" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="">
+<img width="800" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/3cc71204-610f-4198-a52d-4a06fc4310d5">
 
-3. ** Android Studio Setup and Running:**
+
+3. **Android Studio Setup and Running:**
 #### Screenshot 1.3 (Android Studio running where we have opened up project file in "temp" directory)
-<img width="800" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="">
+<img width="800" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="https://github.com/user-attachments/assets/db5c8c7b-3e2d-4afd-b77f-d72e8d0e785a">
 
 #### Screenshot 1.4 (Running the application)
 Simply hit the run button, allow android studio to build and deploy the application to your android device
-<img width="800" alt="Screenshot 2024-10-08 at 4 13 35 AM" src="">
+<img width="800" src="https://github.com/user-attachments/assets/393a84a2-5a71-4182-84c6-c078444d4147">
 
 ---
 
