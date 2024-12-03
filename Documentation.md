@@ -197,7 +197,10 @@ The detection model effectively identifies cracks in the selected images, demons
 ---
 
 ## Youtube Video
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/_1cygE1WyyI/0.jpg)](https://www.youtube.com/watch?v=_1cygE1WyyI)
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/cJLDH00csEc/0.jpg)](https://www.youtube.com/watch?v=cJLDH00csEc)
+
+
+https://youtu.be/cJLDH00csEc
 
 
 
