@@ -192,7 +192,7 @@ The app integrates Android and TensorFlow Lite models to analyze images for side
 ---
 
 ## Comments
-Comments
+The detection model effectively identifies cracks in the selected images, demonstrating strong performance. Initially, it generated multiple bounding boxes for the same crack, leading to overlaps, but we implemented Non-Maximum Suppression (NMS) to consolidate and localize the bounding boxes, significantly improving the results. However, the regression model, intended to predict crack severity, does not provide accurate results in the app. We suspect the issue lies in the conversion to TensorFlow Lite (.tflite) format, potentially due to input shape mismatches or parameter issues. It is important to note that both models work perfectly on Google Colab for their respective tasks, with the regression model predicting severity with high accuracy in its original format. Due to time constraints, we focused on building the app despite this limitation, and while the regression functionality is limited, the detection model remains reliable and accurate, making the app a valuable tool for crack detection.
 
 ---
 
